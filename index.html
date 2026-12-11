@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="James Ralph Casio watch ecommerce demo store">
+  <title>James Ralph | Casio Watch Collection</title>
+  <link rel="icon" href="assets/store-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="James Ralph home"><img src="https://www.jamesralph.com/wp-content/uploads/2020/05/James-Ralph-Co-15.png" alt="James Ralph (Pty) Ltd"></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a>
+    </nav>
+    <button class="cart-button" id="openCart" type="button">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+       
+      <div>
+        <p class="eyebrow">Simple shopping. Smart choices.</p>
+        <h1>Timeless Casio watches for every style.</h1>
+        <p>Experience how creativity becomes contribution and find your favourite Casio product in Southern Africa.</p>
+        <a class="primary-button" href="#products">Shop products</a>
+      </div>
+      <div class="hero-card" aria-hidden="true"><iframe src="images/vid2.mp4" title="G-SHOCK Life" allowfullscreen></iframe><div class="glow"></div><span>NEW</span><strong>Authentic styles</strong><small>Classic, Vintage and G-Shock collections</small></div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">Featured collection</p><h2>Popular products</h2></div><label>Filter <select id="categoryFilter"><option value="all">All products</option><option value="Classic">Classic</option><option value="Vintage">Vintage</option><option value="G-Shock">G-Shock</option></select></label></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about" id="about"><p class="eyebrow">About James Ralph?</p><h2 style="font-size: 20px;" >Welcome to James Ralph! We are the official distributor of Casio products in Southern Africa. 
+      <br>Please feel free to browse our site to find out about our new product releases as well as a listing of our authorised retailers as well as information on our Casio service and repair centres.</h2><p><h3 style="font-size: 20px;"> We pride ourselves on our service and support and we have carefully chosen retailers who best represent our brand, if you have any queries with regards to any of our products please feel free to contact us. </h3> </p></section>
+      
+  
+    </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-header"><h2>Your cart</h2><button id="closeCart" type="button" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer"><div><span>Total</span><strong id="cartTotal">R0.00</strong></div><button class="primary-button full" id="checkoutButton" type="button">Proceed to checkout</button></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <dialog id="checkoutDialog">
+    <form id="checkoutForm">
+      <div class="modal-heading"><div><p class="eyebrow">Secure demo checkout</p><h2>Delivery details</h2></div><button type="button" id="closeCheckout" aria-label="Close checkout">×</button></div>
+      <label>Full name<input name="name" required autocomplete="name"></label>
+      <label>Email address<input name="email" type="email" required autocomplete="email"></label>
+      <label>Street address<input name="address" required autocomplete="street-address"></label>
+      <div class="form-row"><label>City<input name="city" required autocomplete="address-level2"></label><label>Postal code<input name="postal" required inputmode="numeric" autocomplete="postal-code"></label></div>
+      <p class="checkout-note">Demo checkout only. No payment information is collected.</p>
+      <button class="primary-button full" type="submit">Place demo order</button>
+      <p id="checkoutMessage" class="success-message" role="status"></p>
+    </form>
+  </dialog>
+
+  <footer><strong>James Ralph</strong><p></p><small>© <span id="year"></span> James Ralph</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
